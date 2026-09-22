@@ -1,0 +1,10 @@
+{
+  "name": "@superinstance/witness-is-prediction",
+  "version": "0.1.0",
+  "description": "The Rosetta Stone: the witness log IS a prediction. Scars forecast.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": ["witness", "prediction", "rosetta", "substrate", "canon"],
+  "author": "SuperInstance",
+  "license": "MIT"
+}
